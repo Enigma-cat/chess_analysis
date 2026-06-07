@@ -1,0 +1,17 @@
+# Ignore .claude folder
+.claude/
+
+# Ignore lichess_data folder
+lichess_data/
+
+# Ignore output folder
+output/
+
+# Ignore __pycache__ folders
+__pycache__/
+
+plans/
+
+# Ignore specific text files
+broadcast_counts_full.txt
+event_counts_full.txt
